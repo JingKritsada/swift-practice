@@ -2,6 +2,10 @@
 
 An iPhone app where engineering students sell, buy and give away used electronics and robotics parts. Buyer and seller meet on campus to hand over the item.
 
+<img src="docs/screens/start.png" width="240" alt="Start screen of the app, with Login and Register buttons">
+
+*Start screen, captured from the app in the iOS Simulator.*
+
 ## How a purchase works
 
 1. The buyer pays by card in the app. Stripe reserves the money but does not take it yet.
