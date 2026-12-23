@@ -22,7 +22,7 @@ The [payment guide](docs/PaymentDetail/PAYMENT_FLOW_GUIDE.md) explains the desig
 | iOS app | Swift, SwiftUI, MVVM, Stripe PaymentSheet, tokens in Keychain |
 | API | Node.js, Express 5, TypeScript, Zod, Swagger |
 | Data | PostgreSQL, Prisma |
-| Sign-in | Student email, Google, Facebook or Apple |
+| Sign-in | Student email, Google or Facebook |
 
 ## Run it
 
